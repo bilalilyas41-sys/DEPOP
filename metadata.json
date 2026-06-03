@@ -1,0 +1,6 @@
+{
+  "name": "Depop Campaign Hub",
+  "description": "Ravensbourne Web Design portfolio featuring the D&AD Depop Campaign, an interactive e-commerce store, Figma wireframes, and a 2000-word Harvard-referenced reflective blog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
